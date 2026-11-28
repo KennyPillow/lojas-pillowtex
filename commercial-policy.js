@@ -1,5 +1,5 @@
 const commercialPolicy=(()=>{
- const start=Date.parse('2026-11-24T00:00:00-03:00'),end=Date.parse('2026-11-28T00:00:00-03:00');
+ const start=Date.parse('2026-11-24T00:00:00-03:00'),end=Date.parse('2026-12-01T00:00:00-03:00');
  const offers={
  '10030378':{installments:[49,79,99],configLabels:['Somente colchão','Colchão + box Standard Sky','Colchão + baú Promo Sky']},
  '10030381':{installments:[69,99,129],configLabels:['Somente colchão','Colchão + box Standard Sky','Colchão + baú Promo Sky']},
