@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,97504,e=>{"use strict";var i=e.i(43476),r=e.i(76677);e.s(["CookiePreferencesLink",0,function({className:e=""}){return(0,i.jsx)("button",{type:"button",onClick:r.abrirPreferencias,className:e,children:"Preferências de cookies"})}])}]);

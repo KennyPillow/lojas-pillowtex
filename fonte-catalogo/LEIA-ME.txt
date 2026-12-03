@@ -1,0 +1,4 @@
+Cópia do catálogo antigo (pillowtex.admpillowtex.chatgpt.site).
+É a FONTE dos colchões do site novo: em C:\Projetos\site-pillowtex rode
+  node scripts/gerar-colchoes.mjs ../lojas-pillowtex/fonte-catalogo
+O site publicado (raiz deste repo) é o build estático do site-pillowtex.
